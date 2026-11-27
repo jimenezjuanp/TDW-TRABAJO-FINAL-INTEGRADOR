@@ -1,0 +1,442 @@
+/*Estilos Generales*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    font-family: 'Montserrat', Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #2C3E50;
+    background-color: #ffffff;
+    overflow-x: hidden;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.seccion {
+    padding: 5rem 0;
+}
+
+.bg-blanco {
+    background-color: #ffffff;
+}
+
+.bg-sobre-mi {
+    background-color: #B19F9E;
+}
+
+.text-dark-blue {
+    color: #2C3E50;
+}
+
+.text-blanco {
+    color: #ffffff;
+}
+
+/*Divisores Estrellas*/
+.encabezado-seccion {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.encabezado-seccion h2 {
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.divisor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.divisor i {
+    font-size: 1.8rem;
+}
+
+.linea {
+    width: 100px;
+    max-width: 100px;
+    height: 3px;
+    background-color: #2C3E50;
+    border-radius: 5px;
+}
+
+.linea-blanca {
+    background-color: #ffffff;
+}
+
+/*Encabezdo y Menú*/
+.encabezado {
+    background-color: #614D62;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 1.2rem 0;
+}
+
+.encabezado-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.logo-img {
+    width: 70px;
+    height: auto;
+}
+
+button.hamb {
+    display: none;
+    background: transparent;
+    border: none;
+    font-size: 1.8rem;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+nav#menu-principal ul {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+nav#menu-principal ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.95rem;
+    transition: opacity 0.3s ease;
+}
+
+nav#menu-principal ul li a:hover {
+    opacity: 0.75;
+}
+
+/*Sección Hero*/
+.hero {
+    background-color: #B19F9E;
+    color: #ffffff;
+    padding: 5rem 0;
+    text-align: center;
+}
+
+.hero-flex {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.avatar {
+    width: 240px;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 1.5rem;
+}
+
+.hero h1 {
+    font-size: 3.2rem;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 1.3rem;
+}
+
+/*Portafolio*/
+.grid-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+    justify-content: center;
+}
+
+.tarjeta-proyecto {
+    flex: 1 1 300px;
+    max-width: 320px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.enlace-proyecto {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.tarjeta-proyecto:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta-proyecto img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+}
+
+.tarjeta-proyecto h3 {
+    margin-top: 1rem;
+    font-size: 1.3rem;
+    color: #2C3E50;
+}
+
+/*Habilidades*/
+.bg-gris {
+    background-color: #f4f4f4;
+}
+
+.habilidades-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.tarjeta-habilidad {
+    background-color: #ffffff;
+    flex: 1 1 250px;
+    max-width: 300px;
+    padding: 2rem 1.5rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.tarjeta-habilidad i {
+    font-size: 2.8rem;
+    color: #614D62;
+    margin-bottom: 1rem;
+}
+
+.tarjeta-habilidad h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.tarjeta-habilidad p {
+    font-size: 0.9rem;
+}
+
+/*Sobre Mí*/
+.sobre-mi-flex {
+    display: flex;
+    gap: 2.5rem;
+    max-width: 900px;
+    margin: 0 auto 2.5rem auto;
+    text-align: left;
+}
+
+.sobre-mi-flex p {
+    flex: 1;
+    font-size: 1.05rem;
+}
+
+.btn-centro {
+    text-align: center;
+}
+
+.btn-descarga {
+    display: inline-block;
+    border: 2px solid #ffffff;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.8rem 1.8rem;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-descarga:hover {
+    background-color: #ffffff;
+    color: #B19F9E;
+}
+
+/*Formulario de Contacto*/
+.formulario-contacto {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.form-input-line {
+    border-bottom: 2px solid #cecece;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+    transition: border-color 0.3s ease;
+}
+
+.form-input-line:focus-within {
+    border-bottom-color: #B19F9E;
+}
+
+.form-input-line input,
+.form-input-line textarea {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 1.1rem;
+    color: #2C3E50;
+    background: transparent;
+}
+
+.form-input-line textarea {
+    resize: none;
+}
+
+.btn-enviar {
+    background-color: #B19F9E;
+    color: #ffffff;
+    border: none;
+    padding: 0.8rem 2.2rem;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.btn-enviar:hover {
+    opacity: 0.85;
+}
+
+/*Pie de Página*/
+.pie-pagina {
+    color: #ffffff;
+    text-align: center;
+}
+
+.bg-footer-top {
+    background-color: #425563;
+    padding: 4rem 0;
+}
+
+.footer-flex {
+    display: flex;
+    justify-content: space-between;
+    gap: 2.5rem;
+}
+
+.footer-col {
+    flex: 1;
+}
+
+.footer-col h4 {
+    text-transform: uppercase;
+    font-size: 1.25rem;
+    margin-bottom: 1.2rem;
+}
+
+.redes-flex {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.social-btn {
+    width: 45px;
+    height: 45px;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-btn:hover {
+    background-color: #ffffff;
+    color: #425563;
+}
+
+.bg-footer-bottom {
+    background-color: #1A252F;
+    padding: 1.2rem 0;
+    font-size: 0.9rem;
+}
+
+/*Media Queries*/
+@media (max-width: 768px) {
+    .encabezado-flex {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    button.hamb {
+        display: block;
+    }
+
+    nav#menu-principal {
+        display: none;
+        width: 100%;
+        padding-top: 1.5rem;
+    }
+
+    nav#menu-principal.open {
+        display: block;
+    }
+
+    nav#menu-principal ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.2rem;
+    }
+
+    .tarjeta-proyecto {
+        flex: 1 1 100%;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero p {
+        font-size: 1.05rem;
+    }
+
+    .sobre-mi-flex {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .footer-flex {
+        flex-direction: column;
+        gap: 2.5rem;
+    }
+
+    .encabezado-seccion h2 {
+        font-size: 1.8rem;
+        word-wrap: break-word;
+    }
+
+    .redes-flex {
+        flex-wrap: wrap;
+    }
+}

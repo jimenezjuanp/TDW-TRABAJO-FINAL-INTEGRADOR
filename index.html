@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="./img/favicon.png">
+    <title>Trabajo Final Integrador</title>
+</head>
+<body>
+
+    <!--Encabezado y Menú-->
+    <header class="encabezado">
+        <div class="contenedor encabezado-flex">
+            <!--Logo del sitio-->
+            <a class="logo" href="#inicio">
+                <img src="./img/logoJPJ.png" alt="Logo Juan Pedro Jimenez" class="logo-img">
+            </a>
+            
+            <!--Botón Hamburguesa-->
+            <button class="hamb" type="button" aria-expanded="false" aria-label="Abrir menú">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            
+            <!--Menú de Navegación-->
+            <nav id="menu-principal">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#portafolio">Portfolio</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#sobre-mi">Sobre mí</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!--Sección Hero-->
+        <section id="inicio" class="hero">
+            <div class="contenedor hero-flex">
+                <img src="./img/avataaars.svg" alt="Avatar Juan Pedro" class="avatar">
+                <h1>Juan Pedro Jimenez</h1>              
+                <div class="divisor">
+                    <div class="linea linea-blanca"></div>
+                    <i class="fa-solid fa-star"></i>
+                    <div class="linea linea-blanca"></div>
+                </div>            
+                <p>Desarrollador Web - Técnico IT - Informática de Gestión</p>
+            </div>
+        </section>
+
+        <!--Sección Portafolio-->
+        <section id="portafolio" class="seccion bg-blanco text-dark-blue">
+            <div class="contenedor">
+                <div class="encabezado-seccion">
+                    <h2>Portfolio</h2>
+                    <div class="divisor">
+                        <div class="linea"></div>
+                        <i class="fa-solid fa-star"></i>
+                        <div class="linea"></div>
+                    </div>
+                </div>
+
+                <!--Grilla-->
+                <div class="grid-flex">
+                    <article class="tarjeta-proyecto">
+                        <a href="https://jimenezjuanp.github.io/TDW-MT-C5S-LEMON-PIE/" target="_blank" rel="noopener noreferrer" class="enlace-proyecto">
+                            <img src="./img/lemon-pie.jpeg" alt="Lemon Pie">
+                            <h3>Lemon Pie</h3>
+                        </a>
+                    </article>
+
+                    <article class="tarjeta-proyecto">
+                        <a href="https://jimenezjuanp.github.io/MT-C7S/" target="_blank" rel="noopener noreferrer" class="enlace-proyecto">
+                            <img src="./img/CVBatman.png" alt="CV Batman">
+                            <h3>CV Batman</h3>
+                        </a>
+                    </article>
+
+                    <article class="tarjeta-proyecto">
+                        <a href="https://jimenezjuanp.github.io/TDW-MT-C17S-SUPER/" target="_blank" rel="noopener noreferrer" class="enlace-proyecto">
+                            <img src="./img/super.png" alt="Súper">
+                            <h3>Súper</h3>
+                        </a>
+                    </article>
+
+                    <article class="tarjeta-proyecto">
+                        <a href="https://jimenezjuanp.github.io/TDW-TP-N2/" target="_blank" rel="noopener noreferrer" class="enlace-proyecto">
+                            <img src="./img/petshop.jpeg" alt="Pet Shop">
+                            <h3>Pet Shop</h3>
+                        </a>
+                    </article>
+
+                    <article class="tarjeta-proyecto">
+                        <a href="https://jimenezjuanp.github.io/TDW-MT-C11S-PIZZERIA/" target="_blank" rel="noopener noreferrer" class="enlace-proyecto">
+                            <img src="./img/piza.jpeg" alt="Pizzería">
+                            <h3>Pizzería</h3>
+                        </a>
+                    </article>
+
+                    <article class="tarjeta-proyecto">
+                        <a href="https://jimenezjuanp.github.io/TDW-Simulacro-2-Parcial-GameShop/" target="_blank" rel="noopener noreferrer" class="enlace-proyecto">
+                            <img src="./img/gameshop.jpeg" alt="Game Shop">
+                            <h3>Game Shop</h3>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!--Sección Habilidades-->
+        <section id="habilidades" class="seccion bg-gris text-dark-blue">
+            <div class="contenedor">
+                <div class="encabezado-seccion">
+                    <h2>Habilidades</h2>
+                    <div class="divisor">
+                        <div class="linea"></div>
+                        <i class="fa-solid fa-star"></i>
+                        <div class="linea"></div>
+                    </div>
+                </div>
+
+                <div class="habilidades-flex">
+                    <article class="tarjeta-habilidad">
+                        <i class="fa-brands fa-html5"></i>
+                        <h3>HTML5</h3>
+                        <p>Estructura semántica y buenas prácticas.</p>
+                    </article>
+
+                    <article class="tarjeta-habilidad">
+                        <i class="fa-brands fa-css3-alt"></i>
+                        <h3>CSS3</h3>
+                        <p>Flexbox, diseño responsive y estilos personalizados.</p>
+                    </article>
+
+                    <article class="tarjeta-habilidad">
+                        <i class="fa-brands fa-js"></i>
+                        <h3>JavaScript</h3>
+                        <p>Manipulación del DOM e interactividad.</p>
+                    </article>
+
+                    <article class="tarjeta-habilidad">
+                        <i class="fa-brands fa-wordpress"></i>
+                        <h3>WordPress</h3>
+                        <p>Diseño, maquetación y mantenimiento web.</p>
+                    </article>
+
+                    <article class="tarjeta-habilidad">
+                        <i class="fa-brands fa-git-alt"></i>
+                        <h3>Git & GitHub</h3>
+                        <p>Control de versiones y publicación en Pages.</p>
+                    </article>
+
+                    <article class="tarjeta-habilidad">
+                        <i class="fa-brands fa-linux"></i>
+                        <h3>Soporte IT & Linux</h3>
+                        <p>Administración de sistemas, redes y soporte técnico.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!--Ventanas Modales-->
+        <dialog class="modal" id="lemonDialog">
+            <button type="button" class="btn-cerrar-modal" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-contenido">
+                <h2>Lemon Pie</h2>
+                <div class="divisor">
+                    <div class="linea"></div>
+                    <i class="fa-solid fa-star"></i>
+                    <div class="linea"></div>
+                </div>
+                <img src="./img/lemon-pie.jpeg" alt="Lemon Pie">
+                <p>Maquetado web implementando HTML semántico y CSS para estructurar una receta de manera profesional.</p>
+                <button type="button" class="btn-modal cerrar-btn"><i class="fa-solid fa-xmark"></i> Visitar Sitio</button>
+            </div>
+        </dialog>
+
+        <dialog class="modal" id="batmanDialog">
+            <button type="button" class="btn-cerrar-modal" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-contenido">
+                <h2>CV Batman</h2>
+                <div class="divisor">
+                    <div class="linea"></div>
+                    <i class="fa-solid fa-star"></i>
+                    <div class="linea"></div>
+                </div>
+                <img src="./img/CVBatman.png" alt="CV Batman">
+                <p>Desarrollo de Currículum interactivo implementando selectores y metodologías CSS.</p>
+                <button type="button" class="btn-modal cerrar-btn"><i class="fa-solid fa-xmark"></i> Visitar Sitio</button>
+            </div>
+        </dialog>
+
+        <dialog class="modal" id="supersDialog">
+            <button type="button" class="btn-cerrar-modal" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-contenido">
+                <h2>Súpers</h2>
+                <div class="divisor">
+                    <div class="linea"></div>
+                    <i class="fa-solid fa-star"></i>
+                    <div class="linea"></div>
+                </div>
+                <img src="./img/super.png" alt="Súpers">
+                <p>Maquetado web responsivo utilizando las propiedades de Flexbox.</p>
+                <button type="button" class="btn-modal cerrar-btn"><i class="fa-solid fa-xmark"></i> Visitar Sitio</button>
+            </div>
+        </dialog>
+
+        <dialog class="modal" id="petshopDialog">
+            <button type="button" class="btn-cerrar-modal" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-contenido">
+                <h2>Pet Shop</h2>
+                <div class="divisor">
+                    <div class="linea"></div>
+                    <i class="fa-solid fa-star"></i>
+                    <div class="linea"></div>
+                </div>
+                <img src="./img/petshop.jpeg" alt="Pet Shop">
+                <p>Diseño de tienda para mascotas aplicando pseudo-selectores y validación de formularios.</p>
+                <button type="button" class="btn-modal cerrar-btn"><i class="fa-solid fa-xmark"></i> Visitar Sitio</button>
+            </div>
+        </dialog>
+
+        <dialog class="modal" id="pizzeriaDialog">
+            <button type="button" class="btn-cerrar-modal" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-contenido">
+                <h2>Pizzería</h2>
+                <div class="divisor">
+                    <div class="linea"></div>
+                    <i class="fa-solid fa-star"></i>
+                    <div class="linea"></div>
+                </div>
+                <img src="./img/piza.jpeg" alt="Pizzería">
+                <p>Proyecto de estructuración web enfocado en la usabilidad y diseño centrado en el usuario.</p>
+                <button type="button" class="btn-modal cerrar-btn"><i class="fa-solid fa-xmark"></i> Visitar Sitio</button>
+            </div>
+        </dialog>
+
+        <dialog class="modal" id="gameshopDialog">
+            <button type="button" class="btn-cerrar-modal" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-contenido">
+                <h2>Game Shop</h2>
+                <div class="divisor">
+                    <div class="linea"></div>
+                    <i class="fa-solid fa-star"></i>
+                    <div class="linea"></div>
+                </div>
+                <img src="./img/gameshop.jpeg" alt="Game Shop">
+                <p>Desarrollo visual con CSS Grid Layout y metodología Mobile First para catálogo de videojuegos.</p>
+                <button type="button" class="btn-modal cerrar-btn"><i class="fa-solid fa-xmark"></i> Visitar Sitio</button>
+            </div>
+        </dialog>
+
+        <!-- Sección Sobre Mí -->
+        <section id="sobre-mi" class="seccion bg-sobre-mi text-blanco">
+            <div class="contenedor">
+                <div class="encabezado-seccion">
+                    <h2>Sobre Mí</h2>
+                    <div class="divisor">
+                        <div class="linea linea-blanca"></div>
+                        <i class="fa-solid fa-star"></i>
+                        <div class="linea linea-blanca"></div>
+                    </div>
+                </div>
+
+                <div class="sobre-mi-flex">
+                    <p>Soy desarrollador web freelance y técnico en soporte IT de Neuquén. Diseño, maqueto y mantengo sitios web a medida con HTML, CSS, JavaScript y WordPress, priorizando interfaces limpias, responsivas y fáciles de administrar.</p>
+                    <p>Actualmente curso la Tecnicatura en Informática de Gestión en la UNLPam. Cuento con experiencia en redes, mantenimiento de equipos y capacitación informática, además de trabajar con entornos Linux y soporte técnico a distancia.</p>
+                </div>
+
+                <div class="btn-centro">
+                    <a href="https://drive.google.com/file/d/1hdBI3JTyqFE1O_eZIz3sRdtlQHyQxAXS/view?usp=sharing" class="btn-descarga">
+                        <i class="fa-solid fa-download"></i> Descargar CV
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!--Sección Contacto-->
+        <section id="contacto" class="seccion bg-blanco text-dark-blue">
+            <div class="contenedor">
+                <div class="encabezado-seccion">
+                    <h2>Contactame</h2>
+                    <div class="divisor">
+                        <div class="linea"></div>
+                        <i class="fa-solid fa-star"></i>
+                        <div class="linea"></div>
+                    </div>
+                </div>
+
+                <form class="formulario-contacto">
+                    <div class="form-input-line">
+                        <input type="text" placeholder="Nombre Completo" required>
+                    </div>
+                    <div class="form-input-line">
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-input-line">
+                        <input type="tel" placeholder="Número de Teléfono">
+                    </div>
+                    <div class="form-input-line">
+                        <textarea rows="4" placeholder="Mensaje" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-enviar">Enviar</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!--Pie de Página-->
+    <footer class="pie-pagina">
+        <div class="bg-footer-top">
+            <div class="contenedor footer-flex">
+                <div class="footer-col">
+                    <h4>Mi lugar</h4>
+                    <p>Neuquén<br>Argentina</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Sigamos conectados</h4>
+                    <div class="redes-flex">
+                        <a href="https://www.facebook.com/jimenezjpj" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/juanp.711/" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/jimenez-juan-pedro/" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com/jimenezjuanp/" class="social-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Sobre mí</h4>
+                    <p>Soy desarrollador web freelance y técnico en soporte IT. Tengo conocimientos de HTML, CSS, JS y Bootstrap.</p>
+                </div>
+            </div>
+        </div>
+        <div class="bg-footer-bottom">
+            <p>Copyright &copy; Mi sitio 2026</p>
+        </div>
+    </footer>
+
+    <script src="./js/script.js"></script>
+
+</body>
+</html>
